@@ -1,38 +1,36 @@
-<h1 align="center">Hey There!, I'm Hermawan 👋</h1>
+<h1 align="center">Hi 👋, I'm Hermawan</h1>
 
 <p align="center">
-  <i>Cyber Security Enthusiast | Penetration Testing</i>
-</p>
-
-<p align="center">
-  <a href="https://linkedin.com/in/username">
-    <img src="https://img.shields.io/badge/LINKEDIN-blue?style=for-the-badge&logo=linkedin"/>
-  </a>
+  <i>Software Engineer | Backend & System Enthusiast</i>
 </p>
 
 ---
 
 ## 👨‍💻 About Me
-✌️ Current Interests : Cloud Security & Penetration Testing
+- 💻 Focus: Backend Development & System Programming  
+- 🚀 Interested in scalable systems & performance  
+- 🧠 Languages: Python, C, C++, Dart, PHP  
 
 ---
 
-## 🛠️ Security Tools & Script
+## 🛠️ Tech Stack
 
-<p align="left">
-  <img src="https://img.shields.io/badge/Kali_Linux-black?style=for-the-badge&logo=kalilinux"/>
-  <img src="https://img.shields.io/badge/Shell_Script-grey?style=for-the-badge&logo=gnu-bash"/>
-  <img src="https://img.shields.io/badge/PowerShell-blue?style=for-the-badge&logo=powershell"/>
-</p>
-
----
-
-## 💻 Programming Language
-
+### 💡 Programming Languages
 <p>
   <img src="https://img.shields.io/badge/Python-yellow?style=for-the-badge&logo=python"/>
-  <img src="https://img.shields.io/badge/Java-blue?style=for-the-badge&logo=java"/>
+  <img src="https://img.shields.io/badge/C-grey?style=for-the-badge&logo=c"/>
+  <img src="https://img.shields.io/badge/C++-blue?style=for-the-badge&logo=c%2B%2B"/>
+  <img src="https://img.shields.io/badge/Dart-blue?style=for-the-badge&logo=dart"/>
+  <img src="https://img.shields.io/badge/PHP-purple?style=for-the-badge&logo=php"/>
 </p>
+
+---
+
+## 🚀 What I Build
+- 🔹 Backend API (PHP / Python)
+- 🔹 System programming (C / C++)
+- 🔹 Mobile apps (Dart / Flutter)
+- 🔹 Automation scripts
 
 ---
 
@@ -41,3 +39,16 @@
 <p align="center">
   <img src="https://github-readme-stats.vercel.app/api?username=Hermawan-TI&show_icons=true&theme=tokyonight"/>
 </p>
+
+---
+
+## 📌 Featured Projects
+- 🔹 Sistem Reservasi / Web App  
+- 🔹 REST API Backend  
+- 🔹 Aplikasi Mobile Flutter  
+- 🔹 Program C/C++ (algoritma / struktur data)
+
+---
+
+## 📫 Contact
+- LinkedIn: https://linkedin.com/in/username
