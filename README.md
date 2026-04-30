@@ -51,4 +51,4 @@
 ---
 
 ## 📫 Contact
-- LinkedIn: https://linkedin.com/in/username
+- LinkedIn: https://www.linkedin.com/in/hermawan-0a3a03357
